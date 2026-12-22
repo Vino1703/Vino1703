@@ -14,12 +14,12 @@
 
 ## About Me
 
-I'm a **Full Stack Engineer & Backend Architect** based in Coimbatore, India, currently working at **Abn Consultancy Services**. I build production web platforms end to end — type-safe **Next.js** frontends, scalable **Node.js / PHP** APIs and well-modelled **PostgreSQL** databases.
+I'm a **Full Stack Engineer & Backend Architect** based in Coimbatore, India, currently working at **Abn Consultancy Services**. I build production web platforms end to end — type-safe **Next.js & React** frontends, scalable **ASP.NET Core & Node.js** APIs and well-modelled **PostgreSQL & SQL Server** databases.
 
-- **Building** — scalable APIs and full stack apps with Next.js, Node.js & TypeScript
-- **Data** — relational modelling, migrations and query tuning with PostgreSQL, Prisma & MySQL
+- **Building** — enterprise ERP, attendance, asset and warehouse systems with their integrations
+- **Data** — relational modelling, migrations and query tuning with PostgreSQL, SQL Server, Prisma & Drizzle
 - **Security** — JWT rotation, Argon2id hashing, Zod validation and Redis-backed rate limiting
-- **Principles** — clean architecture, fail-fast configuration and code that's easy to maintain
+- **AI workflow** — shipping faster with Claude Code, OpenAI Codex and Google Antigravity
 - **Open to** — collaborating on backend-heavy and full stack products
 
 <br/>
@@ -28,17 +28,32 @@ I'm a **Full Stack Engineer & Backend Architect** based in Coimbatore, India, cu
 
 <div align="center">
 
-<img src="assets/tech-stack.svg" width="100%" alt="Tech stack: Next.js, React, TypeScript, Node.js, Express, PHP, Laravel, ASP.NET, PostgreSQL, MySQL, Prisma, Redis, Docker, Nginx, Linux, Git" />
+<img src="assets/tech-stack.svg" width="100%" alt="Tech stack: Next.js, React, TypeScript, Node.js, Express, ASP.NET Core, PHP, PostgreSQL, SQL Server, MySQL, Prisma, Drizzle, Redis, Docker, Nginx, Linux, Git, GitHub Actions; AI tools: Claude Code, OpenAI Codex, Google Antigravity" />
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,express,php,laravel,cs,dotnet,postgres,mysql,prisma,redis,docker,nginx,linux,git,github,postman&perline=10&theme=dark" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,express,cs,dotnet,php,postgres,mysql,prisma,redis,docker,nginx,linux,git,github,githubactions,postman&perline=10&theme=dark" alt="Technology icons" />
 
 </div>
 
 <br/>
 
-## Featured Projects
+## Professional Work
+
+<sub>Client projects delivered at work — source code is private.</sub>
+
+<div align="center">
+
+<img src="assets/work-native-cow-bell.svg" width="49%" alt="Native Cow Bell — dairy e-commerce platform" />
+<img src="assets/work-coca-cola-attendance.svg" width="49%" alt="Coca-Cola Attendance Integration" />
+<img src="assets/work-erp-asset-management.svg" width="49%" alt="Custom ERP & Asset Management" />
+<img src="assets/work-warehouse-management.svg" width="49%" alt="Warehouse Management" />
+
+</div>
+
+<br/>
+
+## Personal Projects
 
 <div align="center">
 

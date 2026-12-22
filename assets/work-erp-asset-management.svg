@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Custom ERP &amp; Asset Management</title>
+  <desc id="desc">ERP · Enterprise. Tailor-made ERP with asset lifecycle tracking, procurement workflows and third-party integrations.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="440" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1120"/>
+      <stop offset="0.6" stop-color="#0D1430"/>
+      <stop offset="1" stop-color="#150F2E"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="440" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#334155" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="1" y="1" width="438" height="168" rx="16"/></clipPath>
+    <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="48"/></filter>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="3"/></filter>
+
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif; }
+    .mono, .mono text { font-family: 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace; }
+    .in { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.8,.2,1) forwards; }
+    .fade { opacity: 0; animation: fadeIn .6s ease forwards; }
+    .beam { animation: beam linear infinite; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes fadeIn { to { opacity: 1; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+
+    .orb { animation: orb 10s ease-in-out infinite; }
+    @keyframes orb { 50% { transform: translate(-30px, 20px); } }
+    .arrow { animation: nudge 2.4s ease-in-out infinite; }
+    @keyframes nudge { 50% { transform: translate(2px, -2px); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .grid, .orb, .ring, .ping, .float, .scan, .wave, .beam, .sheen, .arrow, .twinkle, .spot { animation: none !important; }
+      .beam, .scan, .sheen, .spot { opacity: 0 !important; }
+      .in { animation-name: fadeIn !important; }
+      .role { animation-name: roleFade !important; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="438" height="168" rx="16" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <circle class="orb" cx="420" cy="10" r="90" fill="#A78BFA" opacity="0.2" filter="url(#soft)"/>
+  </g>
+  <rect x="1" y="1" width="438" height="168" rx="16" stroke="#1E293B" stroke-width="1.5"/>
+  <style>@keyframes beam { to { stroke-dashoffset: -1184.5; } }</style>
+  <rect class="beam" x="1" y="1" width="438" height="168" rx="16" stroke="#A78BFA" stroke-width="4" stroke-opacity="0.55" stroke-linecap="round" stroke-dasharray="168 1016.5" filter="url(#glow)" style="animation-duration:7s;animation-delay:0.00s"/>
+  <rect class="beam" x="1" y="1" width="438" height="168" rx="16" stroke="#A78BFA" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="120 1064.5" style="animation-duration:7s;animation-delay:0.00s"/>
+
+  <g class="in">
+    <rect x="24" y="22" width="36" height="36" rx="10" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.4"/>
+    <g transform="translate(42 40) scale(0.9)" stroke="#A78BFA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-9" y="-9" width="7.5" height="7.5" rx="1.8"/><rect x="1.5" y="-9" width="7.5" height="7.5" rx="1.8"/><rect x="-9" y="1.5" width="7.5" height="7.5" rx="1.8"/><rect x="1.5" y="1.5" width="7.5" height="7.5" rx="1.8"/></g>
+    <text x="72" y="38" font-size="16.5" font-weight="700" fill="#F1F5F9">Custom ERP &amp; Asset Management</text>
+    <text x="72" y="55" class="mono" font-size="11" fill="#64748B">ERP · Enterprise</text>
+    <g class=""><g transform="translate(408 34)" stroke="#64748B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="-5.5" y="-1.5" width="11" height="8.5" rx="2"/><path d="M-3.5 -1.5v-2.5a3.5 3.5 0 0 1 7 0v2.5"/></g></g>
+  </g>
+  <g class="in" style="animation-delay:.15s">
+    <text x="24" y="90" font-size="13.5" fill="#94A3B8">Tailor-made ERP with asset lifecycle tracking,</text>
+    <text x="24" y="111" font-size="13.5" fill="#94A3B8">procurement workflows and third-party integrations.</text>
+  </g>
+  <g class="in" style="animation-delay:.3s">
+    <rect x="24.0" y="126" width="40.7" height="24" rx="12" fill="#A78BFA" fill-opacity="0.1" stroke="#A78BFA" stroke-opacity="0.35"/><text x="44.4" y="142" text-anchor="middle" class="mono" font-size="11.5" fill="#A78BFA">ERP</text>
+    <rect x="72.7" y="126" width="116.6" height="24" rx="12" fill="#A78BFA" fill-opacity="0.1" stroke="#A78BFA" stroke-opacity="0.35"/><text x="131.0" y="142" text-anchor="middle" class="mono" font-size="11.5" fill="#A78BFA">Asset Tracking</text>
+    <rect x="320" y="126" width="96" height="24" rx="12" fill="#34D399" fill-opacity="0.1" stroke="#34D399" stroke-opacity="0.35"/><circle cx="334" cy="138" r="3.5" fill="#34D399"/><text x="344" y="142" font-size="11.5" font-weight="600" fill="#A7F3D0">Client Work</text>
+  </g>
+</svg>

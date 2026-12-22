@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Vinoth Kumar — Full Stack Engineer &amp; Backend Architect</title>
-  <desc id="desc">Animated profile banner: Vinoth Kumar, Full Stack Engineer and Backend Architect, Coimbatore, India, Abn Consultancy Services.</desc>
+  <desc id="desc">Animated profile banner: Vinoth Kumar, Full Stack Engineer and Backend Architect, Coimbatore, India, Abn Consultancy Services. Stack: Next.js, React, ASP.NET Core, Node.js, PostgreSQL, SQL Server.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="900" y2="280" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#0B1120"/>
@@ -8,12 +8,13 @@
       <stop offset="1" stop-color="#150F2E"/>
     </linearGradient>
     <linearGradient id="edge" x1="0" y1="0" x2="900" y2="280" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#6366F1" stop-opacity="0.85"/>
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.55"/>
       <stop offset="0.5" stop-color="#334155" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.55"/>
     </linearGradient>
     <clipPath id="clip"><rect x="1" y="1" width="898" height="278" rx="20"/></clipPath>
     <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="48"/></filter>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="3"/></filter>
 
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#A5B4FC"/>
@@ -34,8 +35,11 @@
       <stop offset="0.5" stop-color="#A5B4FC"/>
       <stop offset="0.58" stop-color="#F8FAFC"/>
       <stop offset="1" stop-color="#F8FAFC"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-560 0;560 0" dur="7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-560 0;560 0" dur="7s" begin="1.5s" repeatCount="indefinite"/>
     </linearGradient>
+    <clipPath id="nameWipe"><rect x="228" y="98" width="0" height="66">
+      <animate attributeName="width" values="0;440" keyTimes="0;1" calcMode="spline" keySplines=".2 .8 .2 1" begin="0.35s" dur="1.1s" fill="freeze"/>
+    </rect></clipPath>
     <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
       <stop offset="0.5" stop-color="#22D3EE"/>
@@ -51,53 +55,69 @@
     <mask id="gridMask" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="280">
       <rect width="900" height="280" fill="url(#gridFade)"/>
     </mask>
+    <clipPath id="type0"><rect x="655" y="102" width="0" height="19"><animate attributeName="width" values="0.0;14.2;21.4;28.6;35.8;43.0;50.2;57.4;64.6;71.8;79.0;86.2;93.4;100.6;107.8;115.0;128.2" calcMode="discrete" begin="1.10s" dur="0.68s" fill="freeze"/></rect></clipPath>
+    <clipPath id="type1"><rect x="655" y="121" width="0" height="19"><animate attributeName="width" values="0.0;28.6;35.8;43.0;50.2;57.4;64.6;71.8;79.0;86.2;93.4;100.6;107.8;115.0;122.2;129.4;136.6;143.8;151.0;158.2;165.4;172.6;179.8;193.0" calcMode="discrete" begin="1.90s" dur="0.96s" fill="freeze"/></rect></clipPath>
+    <clipPath id="type2"><rect x="655" y="140" width="0" height="19"><animate attributeName="width" values="0.0;28.6;35.8;43.0;50.2;57.4;64.6;71.8;79.0;86.2;93.4;100.6;107.8;115.0;122.2;129.4;136.6;143.8;151.0;158.2;171.4" calcMode="discrete" begin="2.98s" dur="0.84s" fill="freeze"/></rect></clipPath>
+    <clipPath id="type3"><rect x="655" y="159" width="0" height="19"><animate attributeName="width" values="0.0;28.6;35.8;43.0;50.2;57.4;64.6;71.8;79.0;86.2;93.4;100.6;107.8;115.0;122.2;129.4;136.6;143.8;151.0;164.2" calcMode="discrete" begin="3.94s" dur="0.80s" fill="freeze"/></rect></clipPath>
+    <clipPath id="type4"><rect x="655" y="178" width="0" height="19"><animate attributeName="width" values="0.0;28.6;35.8;43.0;50.2;57.4;64.6;71.8;79.0;86.2;93.4;100.6;107.8;115.0;122.2;129.4;136.6;143.8;151.0;158.2;165.4;172.6;179.8;193.0" calcMode="discrete" begin="4.86s" dur="0.96s" fill="freeze"/></rect></clipPath>
+    <clipPath id="type5"><rect x="655" y="197" width="0" height="19"><animate attributeName="width" values="0.0;28.6;35.8;43.0;50.2;57.4;64.6;71.8;79.0;86.2;93.4;100.6;107.8;115.0;122.2;129.4;136.6;143.8;151.0;158.2;165.4;178.6" calcMode="discrete" begin="5.94s" dur="0.88s" fill="freeze"/></rect></clipPath>
+    <clipPath id="type6"><rect x="655" y="216" width="0" height="19"><animate attributeName="width" values="0.0;14.2;27.4" calcMode="discrete" begin="6.94s" dur="0.12s" fill="freeze"/></rect></clipPath>
   </defs>
   <style>
     text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif; }
     .mono, .mono text { font-family: 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace; }
     .in { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.8,.2,1) forwards; }
     .fade { opacity: 0; animation: fadeIn .6s ease forwards; }
+    .beam { animation: beam linear infinite; }
     @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
     @keyframes fadeIn { to { opacity: 1; } }
     @keyframes spin { to { transform: rotate(360deg); } }
-    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
 
     .d1 { animation-delay: .15s; } .d2 { animation-delay: .3s; } .d3 { animation-delay: .45s; } .d4 { animation-delay: .6s; }
     .grid { animation: drift 8s linear infinite; }
-    .orb-a { animation: floatA 14s ease-in-out infinite; }
-    .orb-b { animation: floatB 16s ease-in-out infinite; }
-    .orb-c { animation: floatA 18s ease-in-out infinite reverse; }
+    .orb { animation: floatA 14s ease-in-out infinite; }
+    .orb.b { animation-name: floatB; animation-duration: 16s; }
+    .orb.c { animation-duration: 18s; animation-direction: reverse; }
     .ring { transform-box: fill-box; transform-origin: center; animation: spin 12s linear infinite; }
-    .ring-slow { transform-box: fill-box; transform-origin: center; animation: spin 28s linear infinite reverse; }
+    .ring.slow { animation-duration: 28s; animation-direction: reverse; }
     .ping { transform-box: fill-box; transform-origin: center; animation: ping 2s cubic-bezier(0,0,.2,1) infinite; }
     .role { opacity: 0; animation: role 12s ease-in-out infinite; }
-    .r2 { animation-delay: 3s; } .r3 { animation-delay: 6s; } .r4 { animation-delay: 9s; }
+    .r1 { animation-delay: .6s; } .r2 { animation-delay: 3.6s; } .r3 { animation-delay: 6.6s; } .r4 { animation-delay: 9.6s; }
     .float { animation: bob 6s ease-in-out infinite; }
-    .caret { animation: blink 1s steps(1) infinite; }
+    .caret { opacity: 0; animation: blink 1s steps(1) infinite; animation-delay: 7.18s; }
     .scan { animation: scan 7s ease-in-out infinite; }
     @keyframes drift { to { transform: translate(-28px, -28px); } }
     @keyframes floatA { 50% { transform: translate(36px, 18px); } }
     @keyframes floatB { 50% { transform: translate(-40px, -16px); } }
     @keyframes ping { 0% { transform: scale(1); opacity: .75; } 80%, 100% { transform: scale(2.8); opacity: 0; } }
     @keyframes role { 0% { opacity: 0; transform: translateY(10px); } 4%, 22% { opacity: 1; transform: none; } 26%, 100% { opacity: 0; transform: translateY(-10px); } }
+    @keyframes roleFade { 0% { opacity: 0; } 4%, 22% { opacity: 1; } 26%, 100% { opacity: 0; } }
     @keyframes bob { 50% { transform: translateY(-6px); } }
     @keyframes scan { to { transform: translateX(1100px); } }
 
     @media (prefers-reduced-motion: reduce) {
-      * { animation: none !important; }
-      .in, .fade, .r1 { opacity: 1 !important; }
+      .grid, .orb, .ring, .ping, .float, .scan, .wave, .beam, .sheen, .arrow, .twinkle, .spot { animation: none !important; }
+      .beam, .scan, .sheen, .spot { opacity: 0 !important; }
+      .in { animation-name: fadeIn !important; }
+      .role { animation-name: roleFade !important; }
     }
   </style>
 
   <rect x="1" y="1" width="898" height="278" rx="20" fill="url(#bg)"/>
   <g clip-path="url(#clip)">
-    <circle class="orb-a" cx="150" cy="40" r="130" fill="#6366F1" opacity="0.35" filter="url(#soft)"/>
-    <circle class="orb-b" cx="790" cy="270" r="140" fill="#22D3EE" opacity="0.2" filter="url(#soft)"/>
-    <circle class="orb-c" cx="560" cy="0" r="100" fill="#A855F7" opacity="0.16" filter="url(#soft)"/>
+    <circle class="orb" cx="150" cy="40" r="130" fill="#6366F1" opacity="0.35" filter="url(#soft)"/>
+    <circle class="orb b" cx="790" cy="270" r="140" fill="#22D3EE" opacity="0.2" filter="url(#soft)"/>
+    <circle class="orb c" cx="560" cy="0" r="100" fill="#A855F7" opacity="0.16" filter="url(#soft)"/>
     <g mask="url(#gridMask)"><rect class="grid" width="940" height="320" fill="url(#grid)"/></g>
     <rect class="scan" x="-180" y="276" width="180" height="2" fill="url(#scan)"/>
   </g>
-  <rect x="1" y="1" width="898" height="278" rx="20" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="278" rx="20" stroke="url(#edge)" stroke-width="1.2"/>
+  <style>@keyframes beam { to { stroke-dashoffset: -2317.7; } }</style>
+  <rect class="beam" x="1" y="1" width="898" height="278" rx="20" stroke="#22D3EE" stroke-width="4" stroke-opacity="0.55" stroke-linecap="round" stroke-dasharray="238 2079.7" filter="url(#glow)" style="animation-duration:10s;animation-delay:0.00s"/>
+  <rect class="beam" x="1" y="1" width="898" height="278" rx="20" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="170 2147.7" style="animation-duration:10s;animation-delay:0.00s"/>
+  <rect class="beam" x="1" y="1" width="898" height="278" rx="20" stroke="#818CF8" stroke-width="4" stroke-opacity="0.55" stroke-linecap="round" stroke-dasharray="238 2079.7" filter="url(#glow)" style="animation-duration:10s;animation-delay:-5.00s"/>
+  <rect class="beam" x="1" y="1" width="898" height="278" rx="20" stroke="#818CF8" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="170 2147.7" style="animation-duration:10s;animation-delay:-5.00s"/>
 
   <!-- top row -->
   <g class="in">
@@ -112,7 +132,7 @@
 
   <!-- monogram -->
   <g class="in d1">
-    <circle class="ring-slow" cx="130" cy="158" r="76" stroke="#6366F1" stroke-opacity="0.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+    <circle class="ring slow" cx="130" cy="158" r="76" stroke="#6366F1" stroke-opacity="0.5" stroke-dasharray="2 7" stroke-linecap="round"/>
     <circle class="ring" cx="130" cy="158" r="67" stroke="url(#ringGrad)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="150 60 40 171"/>
     <circle cx="130" cy="158" r="56" fill="#0F172A" stroke="#1E293B"/>
     <circle cx="130" cy="158" r="56" fill="url(#monoGlow)"/>
@@ -123,13 +143,13 @@
   <g class="in d2">
     <text x="240" y="100" class="mono" font-size="13" font-weight="600" letter-spacing="4" fill="#22D3EE">HELLO, I'M</text>
   </g>
-  <g class="in d2">
+  <g clip-path="url(#nameWipe)">
     <text x="237" y="150" font-size="50" font-weight="800" letter-spacing="-1" fill="url(#nameGrad)">Vinoth Kumar</text>
   </g>
-  <g class="in d3">
+  <g>
     <text class="role r1" x="240" y="190" font-size="22" font-weight="600" fill="url(#accent)">Full Stack Engineer</text>
     <text class="role r2" x="240" y="190" font-size="22" font-weight="600" fill="url(#accent)">Backend Architect</text>
-    <text class="role r3" x="240" y="190" font-size="22" font-weight="600" fill="url(#accent)">Next.js · Node.js · TypeScript</text>
+    <text class="role r3" x="240" y="190" font-size="22" font-weight="600" fill="url(#accent)">Next.js · ASP.NET Core · Node.js</text>
     <text class="role r4" x="240" y="190" font-size="22" font-weight="600" fill="url(#accent)">Building Scalable Systems</text>
   </g>
   <g class="in d4">
@@ -141,23 +161,24 @@
     <text x="430" y="227" font-size="14" fill="#94A3B8">Abn Consultancy Services</text>
   </g>
 
-  <!-- floating code card -->
+  <!-- floating code card (typed in) -->
   <g class="in d3">
     <g class="float">
-      <rect x="632" y="76" width="228" height="160" rx="12" fill="#0A1020" fill-opacity="0.85" stroke="#1E293B"/>
-      <path d="M632 102h228" stroke="#1E293B"/>
-      <circle cx="648" cy="89" r="4" fill="#F87171" fill-opacity="0.85"/>
-      <circle cx="662" cy="89" r="4" fill="#FBBF24" fill-opacity="0.85"/>
-      <circle cx="676" cy="89" r="4" fill="#34D399" fill-opacity="0.85"/>
-      <text x="846" y="93" text-anchor="end" class="mono" font-size="11" fill="#64748B">profile.ts</text>
+      <rect x="632" y="68" width="228" height="182" rx="12" fill="#0A1020" fill-opacity="0.88" stroke="#1E293B"/>
+      <path d="M632 94h228" stroke="#1E293B"/>
+      <circle cx="648" cy="81" r="4" fill="#F87171" fill-opacity="0.85"/>
+      <circle cx="662" cy="81" r="4" fill="#FBBF24" fill-opacity="0.85"/>
+      <circle cx="676" cy="81" r="4" fill="#34D399" fill-opacity="0.85"/>
+      <text x="846" y="85" text-anchor="end" class="mono" font-size="11" fill="#64748B">profile.ts</text>
       <g class="mono" font-size="12">
-        <g class="fade" style="animation-delay:1.00s"><text x="648" y="125" text-anchor="end" fill="#64748B">1</text><text x="662" y="125"><tspan fill="#C792EA">const</tspan> <tspan fill="#CBD5E1">vinoth</tspan> <tspan fill="#89DDFF">=</tspan> <tspan fill="#89DDFF">{</tspan></text></g>
-        <g class="fade" style="animation-delay:1.18s"><text x="648" y="144" text-anchor="end" fill="#64748B">2</text><text x="662" y="144"><tspan x="680" fill="#82AAFF">role</tspan><tspan fill="#89DDFF">:</tspan> <tspan fill="#C3E88D">"Full Stack"</tspan><tspan fill="#89DDFF">,</tspan></text></g>
-        <g class="fade" style="animation-delay:1.36s"><text x="648" y="163" text-anchor="end" fill="#64748B">3</text><text x="662" y="163"><tspan x="680" fill="#82AAFF">web</tspan><tspan fill="#89DDFF">:</tspan> <tspan fill="#C3E88D">"Next.js"</tspan><tspan fill="#89DDFF">,</tspan></text></g>
-        <g class="fade" style="animation-delay:1.54s"><text x="648" y="182" text-anchor="end" fill="#64748B">4</text><text x="662" y="182"><tspan x="680" fill="#82AAFF">api</tspan><tspan fill="#89DDFF">:</tspan> <tspan fill="#C3E88D">"Node · PHP"</tspan><tspan fill="#89DDFF">,</tspan></text></g>
-        <g class="fade" style="animation-delay:1.72s"><text x="648" y="201" text-anchor="end" fill="#64748B">5</text><text x="662" y="201"><tspan x="680" fill="#82AAFF">db</tspan><tspan fill="#89DDFF">:</tspan> <tspan fill="#C3E88D">"PostgreSQL"</tspan><tspan fill="#89DDFF">,</tspan></text></g>
-        <g class="fade" style="animation-delay:1.90s"><text x="648" y="220" text-anchor="end" fill="#64748B">6</text><text x="662" y="220"><tspan fill="#89DDFF">};</tspan></text></g>
-        <rect class="caret" x="682" y="211" width="7" height="14" rx="1" fill="#22D3EE"/>
+        <text x="648" y="116" text-anchor="end" fill="#64748B">1</text><text x="662.0" y="116" clip-path="url(#type0)" xml:space="preserve"><tspan fill="#C792EA">const</tspan><tspan fill="#CBD5E1"> vinoth </tspan><tspan fill="#89DDFF">= {</tspan></text>
+        <text x="648" y="135" text-anchor="end" fill="#64748B">2</text><text x="676.4" y="135" clip-path="url(#type1)" xml:space="preserve"><tspan fill="#82AAFF">web</tspan><tspan fill="#89DDFF">: </tspan><tspan fill="#C3E88D">"Next.js · React"</tspan><tspan fill="#89DDFF">,</tspan></text>
+        <text x="648" y="154" text-anchor="end" fill="#64748B">3</text><text x="676.4" y="154" clip-path="url(#type2)" xml:space="preserve"><tspan fill="#82AAFF">api</tspan><tspan fill="#89DDFF">: </tspan><tspan fill="#C3E88D">"ASP.NET Core"</tspan><tspan fill="#89DDFF">,</tspan></text>
+        <text x="648" y="173" text-anchor="end" fill="#64748B">4</text><text x="676.4" y="173" clip-path="url(#type3)" xml:space="preserve"><tspan fill="#82AAFF">runtime</tspan><tspan fill="#89DDFF">: </tspan><tspan fill="#C3E88D">"Node.js"</tspan><tspan fill="#89DDFF">,</tspan></text>
+        <text x="648" y="192" text-anchor="end" fill="#64748B">5</text><text x="676.4" y="192" clip-path="url(#type4)" xml:space="preserve"><tspan fill="#82AAFF">db</tspan><tspan fill="#89DDFF">: </tspan><tspan fill="#C3E88D">"Postgres · MSSQL"</tspan><tspan fill="#89DDFF">,</tspan></text>
+        <text x="648" y="211" text-anchor="end" fill="#64748B">6</text><text x="676.4" y="211" clip-path="url(#type5)" xml:space="preserve"><tspan fill="#82AAFF">ai</tspan><tspan fill="#89DDFF">: </tspan><tspan fill="#C3E88D">"Claude · Codex"</tspan><tspan fill="#89DDFF">,</tspan></text>
+        <text x="648" y="230" text-anchor="end" fill="#64748B">7</text><text x="662.0" y="230" clip-path="url(#type6)" xml:space="preserve"><tspan fill="#89DDFF">};</tspan></text>
+        <rect class="caret" x="679.4" y="219" width="7" height="14" rx="1" fill="#22D3EE"/>
       </g>
     </g>
   </g>
