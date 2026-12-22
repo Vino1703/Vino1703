@@ -16,7 +16,8 @@
 
 I'm a **Full Stack Engineer & Backend Architect** based in Coimbatore, India, currently working at **Abn Consultancy Services**. I build production web platforms end to end — type-safe **Next.js & React** frontends, scalable **ASP.NET Core & Node.js** APIs and well-modelled **PostgreSQL & SQL Server** databases.
 
-- **Building** — enterprise ERP, attendance, asset and warehouse systems with their integrations
+- **Building** — configuration-driven products: one standard codebase serving many customers
+- **Delivered** — billing, ERP, asset, attendance and warehouse systems with their integrations
 - **Data** — relational modelling, migrations and query tuning with PostgreSQL, SQL Server, Prisma & Drizzle
 - **Security** — JWT rotation, Argon2id hashing, Zod validation and Redis-backed rate limiting
 - **AI workflow** — shipping faster with Claude Code, OpenAI Codex and Google Antigravity
@@ -28,11 +29,23 @@ I'm a **Full Stack Engineer & Backend Architect** based in Coimbatore, India, cu
 
 <div align="center">
 
-<img src="assets/tech-stack.svg" width="100%" alt="Tech stack: Next.js, React, TypeScript, Node.js, Express, ASP.NET Core, PHP, PostgreSQL, SQL Server, MySQL, Prisma, Drizzle, Redis, Docker, Nginx, Linux, Git, GitHub Actions; AI tools: Claude Code, OpenAI Codex, Google Antigravity" />
+<img src="assets/tech-stack.svg" width="100%" alt="Tech stack: Next.js, React, TypeScript, Tailwind CSS, Electron, ASP.NET Core, EF Core, Node.js, Express, PostgreSQL, SQL Server, MySQL, Prisma, Drizzle, Redis, Docker, Nginx, Linux, Jenkins, GitHub Actions; AI tools: Claude Code, OpenAI Codex, Google Antigravity" />
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,express,cs,dotnet,php,postgres,mysql,prisma,redis,docker,nginx,linux,git,github,githubactions,postman&perline=10&theme=dark" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,electron,cs,dotnet,nodejs,express,php,postgres,mysql,prisma,redis,docker,nginx,linux,git,githubactions,jenkins&perline=10&theme=dark" alt="Technology icons" />
+
+</div>
+
+<br/>
+
+## Platform Architecture
+
+I build **configuration-driven products** — one standard codebase that is tailored for each customer through configuration instead of code forks.
+
+<div align="center">
+
+<img src="assets/architecture.svg" width="100%" alt="One standard product serves many customers through a configuration layer — no code forks" />
 
 </div>
 
@@ -40,9 +53,11 @@ I'm a **Full Stack Engineer & Backend Architect** based in Coimbatore, India, cu
 
 ## Professional Work
 
-<sub>Client projects delivered at work — source code is private.</sub>
+<sub>Products and client projects delivered at work — source code is private.</sub>
 
 <div align="center">
+
+<img src="assets/work-dynamic-billing.svg" width="100%" alt="Dynamic Billing — multi-industry GST billing product" />
 
 <img src="assets/work-native-cow-bell.svg" width="49%" alt="Native Cow Bell — dairy e-commerce platform" />
 <img src="assets/work-coca-cola-attendance.svg" width="49%" alt="Coca-Cola Attendance Integration" />
@@ -57,10 +72,9 @@ I'm a **Full Stack Engineer & Backend Architect** based in Coimbatore, India, cu
 
 <div align="center">
 
-<a href="https://github.com/Vino1703/Vinoo-Blog"><img src="assets/project-vinoo-blog.svg" width="49%" alt="Vinoo-Blog" /></a>
-<a href="https://github.com/Vino1703/SHC-attendance"><img src="assets/project-shc-attendance.svg" width="49%" alt="SHC-attendance" /></a>
-<a href="https://github.com/Vino1703/Paypark"><img src="assets/project-paypark.svg" width="49%" alt="Paypark" /></a>
-<a href="https://github.com/Vino1703/.NetWebApi_Sample"><img src="assets/project-dotnet-webapi.svg" width="49%" alt=".NetWebApi_Sample" /></a>
+<a href="https://github.com/Vino1703/Vinoo-Blog"><img src="assets/project-vinoo-blog.svg" width="32.5%" alt="Vinoo-Blog" /></a>
+<a href="https://github.com/Vino1703/SHC-attendance"><img src="assets/project-shc-attendance.svg" width="32.5%" alt="SHC-attendance" /></a>
+<a href="https://github.com/Vino1703/Paypark"><img src="assets/project-paypark.svg" width="32.5%" alt="Paypark" /></a>
 
 </div>
 

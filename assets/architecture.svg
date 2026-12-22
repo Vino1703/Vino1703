@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="340" viewBox="0 0 900 340" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Configuration-driven platform architecture</title>
+  <desc id="desc">One standard product serves many customers. A configuration layer tailors screens, workflows, reports and access for each client, with no code forks.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1120"/>
+      <stop offset="0.6" stop-color="#0D1430"/>
+      <stop offset="1" stop-color="#150F2E"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="900" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#334155" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="1" y="1" width="898" height="338" rx="20"/></clipPath>
+    <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="48"/></filter>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="3"/></filter>
+
+    <path id="coreWire" d="M246 176H318"/>
+    <linearGradient id="coreFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.22"/><stop offset="1" stop-color="#0F172A" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="cfgFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A855F7" stop-opacity="0.16"/><stop offset="1" stop-color="#0F172A" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif; }
+    .mono, .mono text { font-family: 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace; }
+    .in { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.8,.2,1) forwards; }
+    .fade { opacity: 0; animation: fadeIn .6s ease forwards; }
+    .beam { animation: beam linear infinite; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes fadeIn { to { opacity: 1; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+
+    .orb { animation: orb 16s ease-in-out infinite; }
+    @keyframes orb { 50% { transform: translate(-50px, 25px); } }
+    .flow { animation: flow 1.2s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -9; } }
+    .ping { transform-box: fill-box; transform-origin: center; animation: ping 2.2s cubic-bezier(0,0,.2,1) infinite; }
+    @keyframes ping { 0% { transform: scale(1); opacity: .7; } 80%, 100% { transform: scale(2.6); opacity: 0; } }
+    .track { fill: #22D3EE; fill-opacity: .55; animation: track 7s ease-in-out infinite; }
+    @keyframes track { 0%, 8% { fill: #334155; } 16%, 88% { fill: #22D3EE; } 96%, 100% { fill: #334155; } }
+    .knob { animation: knob 7s ease-in-out infinite; }
+    @keyframes knob { 0%, 8% { transform: translateX(-14px); } 16%, 88% { transform: none; } 96%, 100% { transform: translateX(-14px); } }
+    .glow { animation: glow 3.2s ease-in-out infinite; }
+    @keyframes glow { 50% { stroke-opacity: .9; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .grid, .orb, .ring, .ping, .float, .scan, .wave, .beam, .sheen, .arrow, .twinkle, .spot { animation: none !important; }
+      .beam, .scan, .sheen, .spot { opacity: 0 !important; }
+      .in { animation-name: fadeIn !important; }
+      .role { animation-name: roleFade !important; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .packet { display: none; }
+      .flow, .knob, .track, .glow { animation: none !important; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="898" height="338" rx="20" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <circle class="orb" cx="780" cy="30" r="130" fill="#6366F1" opacity="0.2" filter="url(#soft)"/>
+    <circle cx="420" cy="340" r="130" fill="#A855F7" opacity="0.12" filter="url(#soft)"/>
+  </g>
+  <rect x="1" y="1" width="898" height="338" rx="20" stroke="url(#edge)" stroke-width="1.2"/>
+  <style>@keyframes beam { to { stroke-dashoffset: -2437.7; } }</style>
+  <rect class="beam" x="1" y="1" width="898" height="338" rx="20" stroke="#818CF8" stroke-width="4" stroke-opacity="0.55" stroke-linecap="round" stroke-dasharray="280 2157.7" filter="url(#glow)" style="animation-duration:12s;animation-delay:0.00s"/>
+  <rect class="beam" x="1" y="1" width="898" height="338" rx="20" stroke="#818CF8" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="200 2237.7" style="animation-duration:12s;animation-delay:0.00s"/>
+  <rect class="beam" x="1" y="1" width="898" height="338" rx="20" stroke="#22D3EE" stroke-width="4" stroke-opacity="0.55" stroke-linecap="round" stroke-dasharray="280 2157.7" filter="url(#glow)" style="animation-duration:12s;animation-delay:-6.00s"/>
+  <rect class="beam" x="1" y="1" width="898" height="338" rx="20" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="200 2237.7" style="animation-duration:12s;animation-delay:-6.00s"/>
+
+  <g class="in">
+    <text x="36" y="46" class="mono" font-size="12" letter-spacing="2" fill="#22D3EE">// platform architecture</text>
+    <text x="36" y="76" font-size="22" font-weight="800" fill="#F1F5F9">One product. Many customers. Zero forks.</text>
+  </g>
+
+  <!-- wires -->
+  <path class="flow" d="M246 176H318" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path id="wire0" class="flow" d="M554 176C590 176 584 115.0 620 115.0" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path id="wire1" class="flow" d="M554 176C590 176 584 159.0 620 159.0" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path id="wire2" class="flow" d="M554 176C590 176 584 203.0 620 203.0" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path id="wire3" class="flow" d="M554 176C590 176 584 247.0 620 247.0" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 5"/>
+
+  <!-- core -->
+  <g class="in" style="animation-delay:.3s">
+    <rect x="36" y="112" width="210" height="128" rx="16" fill="url(#coreFill)" stroke="#6366F1" stroke-opacity="0.45"/>
+    <rect class="glow" x="36" y="112" width="210" height="128" rx="16" stroke="#818CF8" stroke-opacity="0.15" stroke-width="2"/>
+    <rect x="56" y="132" width="40" height="40" rx="11" fill="#6366F1" fill-opacity="0.15" stroke="#6366F1" stroke-opacity="0.45"/>
+    <g transform="translate(76 152)" stroke="#A5B4FC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -9l10 5-10 5-10-5z"/><path d="M-10 0.5l10 5 10-5"/><path d="M-10 5l10 5 10-5"/></g>
+    <text x="108" y="149" font-size="14" font-weight="700" fill="#F1F5F9">Standard Product</text>
+    <text x="108" y="166" class="mono" font-size="11" fill="#64748B">single codebase</text>
+    <rect x="56.0" y="200" width="38.5" height="22" rx="11" fill="#6366F1" fill-opacity="0.12" stroke="#6366F1" stroke-opacity="0.4"/><text x="75.2" y="215" text-anchor="middle" class="mono" font-size="11" fill="#A5B4FC">Web</text><rect x="100.5" y="200" width="38.5" height="22" rx="11" fill="#6366F1" fill-opacity="0.12" stroke="#6366F1" stroke-opacity="0.4"/><text x="119.7" y="215" text-anchor="middle" class="mono" font-size="11" fill="#A5B4FC">API</text><rect x="144.9" y="200" width="58.9" height="22" rx="11" fill="#6366F1" fill-opacity="0.12" stroke="#6366F1" stroke-opacity="0.4"/><text x="174.4" y="215" text-anchor="middle" class="mono" font-size="11" fill="#A5B4FC">Mobile</text>
+  </g>
+
+  <!-- configuration layer -->
+  <g class="in" style="animation-delay:.5s">
+    <rect x="318" y="100" width="236" height="152" rx="16" fill="url(#cfgFill)" stroke="#A855F7" stroke-opacity="0.45"/>
+    <text x="338" y="130" font-size="14" font-weight="700" fill="#F1F5F9">Configuration Layer</text>
+    <text x="338" y="147" class="mono" font-size="10.5" fill="#64748B">tailored per client</text>
+    <text x="338" y="174.5" font-size="12.5" fill="#CBD5E1">Screens &amp; fields</text><rect class="track" style="animation-delay:1.2s" x="506" y="163" width="28" height="14" rx="7"/><circle class="knob" style="animation-delay:1.2s" cx="527" cy="170" r="5" fill="#F8FAFC"/>
+    <text x="338" y="202.5" font-size="12.5" fill="#CBD5E1">Workflows &amp; approvals</text><rect class="track" style="animation-delay:1.9s" x="506" y="191" width="28" height="14" rx="7"/><circle class="knob" style="animation-delay:1.9s" cx="527" cy="198" r="5" fill="#F8FAFC"/>
+    <text x="338" y="230.5" font-size="12.5" fill="#CBD5E1">Reports &amp; access</text><rect class="track" style="animation-delay:2.6s" x="506" y="219" width="28" height="14" rx="7"/><circle class="knob" style="animation-delay:2.6s" cx="527" cy="226" r="5" fill="#F8FAFC"/>
+  </g>
+
+  <!-- clients -->
+  <g class="in" style="animation-delay:0.70s"><rect x="620" y="96" width="244" height="38" rx="10" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B"/><rect x="621" y="105" width="3" height="20" rx="1.5" fill="#818CF8"/><text x="636" y="113" font-size="13" font-weight="700" fill="#F1F5F9">Client A</text><text x="636" y="127" class="mono" font-size="10.5" fill="#64748B">Enterprise</text><rect x="770" y="105.0" width="46" height="4" rx="2" fill="#818CF8" fill-opacity="0.75"/><rect x="770" y="112.5" width="30" height="4" rx="2" fill="#818CF8" fill-opacity="0.55"/><rect x="770" y="120.0" width="38" height="4" rx="2" fill="#818CF8" fill-opacity="0.35"/><circle class="ping" style="animation-delay:0.0s" cx="846" cy="115.0" r="3.5" fill="#34D399"/><circle cx="846" cy="115.0" r="3.5" fill="#34D399"/></g>
+  <g class="in" style="animation-delay:0.82s"><rect x="620" y="140" width="244" height="38" rx="10" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B"/><rect x="621" y="149" width="3" height="20" rx="1.5" fill="#22D3EE"/><text x="636" y="157" font-size="13" font-weight="700" fill="#F1F5F9">Client B</text><text x="636" y="171" class="mono" font-size="10.5" fill="#64748B">Government</text><rect x="770" y="149.0" width="30" height="4" rx="2" fill="#22D3EE" fill-opacity="0.75"/><rect x="770" y="156.5" width="44" height="4" rx="2" fill="#22D3EE" fill-opacity="0.55"/><rect x="770" y="164.0" width="24" height="4" rx="2" fill="#22D3EE" fill-opacity="0.35"/><circle class="ping" style="animation-delay:0.5s" cx="846" cy="159.0" r="3.5" fill="#34D399"/><circle cx="846" cy="159.0" r="3.5" fill="#34D399"/></g>
+  <g class="in" style="animation-delay:0.94s"><rect x="620" y="184" width="244" height="38" rx="10" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B"/><rect x="621" y="193" width="3" height="20" rx="1.5" fill="#A78BFA"/><text x="636" y="201" font-size="13" font-weight="700" fill="#F1F5F9">Client C</text><text x="636" y="215" class="mono" font-size="10.5" fill="#64748B">Hospitality</text><rect x="770" y="193.0" width="40" height="4" rx="2" fill="#A78BFA" fill-opacity="0.75"/><rect x="770" y="200.5" width="22" height="4" rx="2" fill="#A78BFA" fill-opacity="0.55"/><rect x="770" y="208.0" width="46" height="4" rx="2" fill="#A78BFA" fill-opacity="0.35"/><circle class="ping" style="animation-delay:1.0s" cx="846" cy="203.0" r="3.5" fill="#34D399"/><circle cx="846" cy="203.0" r="3.5" fill="#34D399"/></g>
+  <g class="in" style="animation-delay:1.06s"><rect x="620" y="228" width="244" height="38" rx="10" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B"/><rect x="621" y="237" width="3" height="20" rx="1.5" fill="#60A5FA"/><text x="636" y="245" font-size="13" font-weight="700" fill="#F1F5F9">Client D</text><text x="636" y="259" class="mono" font-size="10.5" fill="#64748B">Retail</text><rect x="770" y="237.0" width="24" height="4" rx="2" fill="#60A5FA" fill-opacity="0.75"/><rect x="770" y="244.5" width="40" height="4" rx="2" fill="#60A5FA" fill-opacity="0.55"/><rect x="770" y="252.0" width="34" height="4" rx="2" fill="#60A5FA" fill-opacity="0.35"/><circle class="ping" style="animation-delay:1.5s" cx="846" cy="247.0" r="3.5" fill="#34D399"/><circle cx="846" cy="247.0" r="3.5" fill="#34D399"/></g>
+
+  <!-- data packets -->
+  <circle class="packet" r="3.5" fill="#818CF8" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="2.4s" begin="1.6s" repeatCount="indefinite"/><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite"><mpath xlink:href="#wire0"/></animateMotion></circle>
+  <circle class="packet" r="3.5" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="2.4s" begin="2.2s" repeatCount="indefinite"/><animateMotion dur="2.4s" begin="2.2s" repeatCount="indefinite"><mpath xlink:href="#wire1"/></animateMotion></circle>
+  <circle class="packet" r="3.5" fill="#A78BFA" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="2.4s" begin="2.8s" repeatCount="indefinite"/><animateMotion dur="2.4s" begin="2.8s" repeatCount="indefinite"><mpath xlink:href="#wire2"/></animateMotion></circle>
+  <circle class="packet" r="3.5" fill="#60A5FA" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="2.4s" begin="3.4s" repeatCount="indefinite"/><animateMotion dur="2.4s" begin="3.4s" repeatCount="indefinite"><mpath xlink:href="#wire3"/></animateMotion></circle>
+  <circle class="packet" r="4" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="1.4s" begin="1.2s" repeatCount="indefinite"/><animateMotion dur="1.4s" begin="1.2s" repeatCount="indefinite"><mpath xlink:href="#coreWire"/></animateMotion></circle>
+
+  <!-- outcomes -->
+  <g class="in" style="animation-delay:1.10s"><rect x="17.6" y="288" width="220.8" height="30" rx="15" fill="#111A2E" stroke="#1E293B"/><circle cx="34.6" cy="303" r="7.5" fill="#34D399" fill-opacity="0.15"/><g transform="translate(34.6 303)" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-3.5 0l2.5 2.5 4.5-5"/></g><text x="48.6" y="307.5" font-size="12.5" font-weight="500" fill="#CBD5E1">One codebase, many clients</text></g>
+  <g class="in" style="animation-delay:1.20s"><rect x="248.3" y="288" width="220.8" height="30" rx="15" fill="#111A2E" stroke="#1E293B"/><circle cx="265.3" cy="303" r="7.5" fill="#34D399" fill-opacity="0.15"/><g transform="translate(265.3 303)" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-3.5 0l2.5 2.5 4.5-5"/></g><text x="279.3" y="307.5" font-size="12.5" font-weight="500" fill="#CBD5E1">Per-client setup, no forks</text></g>
+  <g class="in" style="animation-delay:1.30s"><rect x="479.1" y="288" width="213.9" height="30" rx="15" fill="#111A2E" stroke="#1E293B"/><circle cx="496.1" cy="303" r="7.5" fill="#34D399" fill-opacity="0.15"/><g transform="translate(496.1 303)" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-3.5 0l2.5 2.5 4.5-5"/></g><text x="510.1" y="307.5" font-size="12.5" font-weight="500" fill="#CBD5E1">Dynamic screens &amp; reports</text></g>
+  <g class="in" style="animation-delay:1.40s"><rect x="702.9" y="288" width="179.5" height="30" rx="15" fill="#111A2E" stroke="#1E293B"/><circle cx="719.9" cy="303" r="7.5" fill="#34D399" fill-opacity="0.15"/><g transform="translate(719.9 303)" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-3.5 0l2.5 2.5 4.5-5"/></g><text x="733.9" y="307.5" font-size="12.5" font-weight="500" fill="#CBD5E1">Tenant-isolated data</text></g>
+</svg>

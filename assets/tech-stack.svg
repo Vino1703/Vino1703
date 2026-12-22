@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="448" viewBox="0 0 900 448" fill="none" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="448" viewBox="0 0 900 448" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Tech stack</title>
-  <desc id="desc">Frontend: Next.js · App Router, React, TypeScript, JavaScript, HTML &amp; CSS, Zod Validation. Backend: Node.js, Express.js, ASP.NET Core, PHP · Laravel, REST · JWT Auth, Puppeteer PDF. Data: PostgreSQL, SQL Server, MySQL, Prisma ORM, Drizzle ORM, Redis. DevOps and tools: Docker, Nginx, Linux · Ubuntu, Git &amp; GitHub, GitHub Actions, Postman. AI-powered workflow: Claude Code, OpenAI Codex, Google Antigravity, MCP &amp; Agents.</desc>
+  <desc id="desc">Frontend: Next.js · App Router, React, TypeScript, Tailwind CSS, Electron Desktop, Zod Validation. Backend: ASP.NET Core · C#, EF Core, Node.js, Express.js, REST · JWT Auth, PHP · Laravel. Data: PostgreSQL, SQL Server, MySQL, Prisma ORM, Drizzle ORM, Redis. DevOps and tools: Docker, Nginx, Linux · Ubuntu, Git &amp; GitHub, Jenkins · CI/CD, GitHub Actions. AI-powered workflow: Claude Code, OpenAI Codex, Google Antigravity, MCP &amp; Agents.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="900" y2="448" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#0B1120"/>
@@ -89,13 +89,13 @@
     <rect x="42" y="44" width="38" height="38" rx="10" fill="#818CF8" fill-opacity="0.12" stroke="#818CF8" stroke-opacity="0.4"/>
     <g transform="translate(61 63)" stroke="#818CF8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="-10" y="-8" width="20" height="14" rx="2"/><path d="M-4 10h8M0 6v4"/><path d="M-3.5 -3.5l-2.5 2.5 2.5 2.5M3.5 -3.5l2.5 2.5-2.5 2.5"/></g>
     <text x="92" y="60" font-size="16" font-weight="700" fill="#F1F5F9">Frontend</text>
-    <text x="92" y="78" font-size="11.5" fill="#64748B">UI &amp; web apps</text>
+    <text x="92" y="78" font-size="11.5" fill="#64748B">Web &amp; desktop apps</text>
     <path d="M42 98H208" stroke="#1E293B"/>
       <g class="in" style="animation-delay:0.50s"><rect x="42" y="112" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="56" cy="126" r="3.5" fill="#818CF8"/><text x="68" y="130.5" font-size="13" font-weight="500" fill="#CBD5E1">Next.js · App Router</text></g>
       <g class="in" style="animation-delay:0.57s"><rect x="42" y="148" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="56" cy="162" r="3.5" fill="#818CF8"/><text x="68" y="166.5" font-size="13" font-weight="500" fill="#CBD5E1">React</text></g>
       <g class="in" style="animation-delay:0.64s"><rect x="42" y="184" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="56" cy="198" r="3.5" fill="#818CF8"/><text x="68" y="202.5" font-size="13" font-weight="500" fill="#CBD5E1">TypeScript</text></g>
-      <g class="in" style="animation-delay:0.71s"><rect x="42" y="220" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="56" cy="234" r="3.5" fill="#818CF8"/><text x="68" y="238.5" font-size="13" font-weight="500" fill="#CBD5E1">JavaScript</text></g>
-      <g class="in" style="animation-delay:0.78s"><rect x="42" y="256" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="56" cy="270" r="3.5" fill="#818CF8"/><text x="68" y="274.5" font-size="13" font-weight="500" fill="#CBD5E1">HTML &amp; CSS</text></g>
+      <g class="in" style="animation-delay:0.71s"><rect x="42" y="220" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="56" cy="234" r="3.5" fill="#818CF8"/><text x="68" y="238.5" font-size="13" font-weight="500" fill="#CBD5E1">Tailwind CSS</text></g>
+      <g class="in" style="animation-delay:0.78s"><rect x="42" y="256" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="56" cy="270" r="3.5" fill="#818CF8"/><text x="68" y="274.5" font-size="13" font-weight="500" fill="#CBD5E1">Electron Desktop</text></g>
       <g class="in" style="animation-delay:0.85s"><rect x="42" y="292" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="56" cy="306" r="3.5" fill="#818CF8"/><text x="68" y="310.5" font-size="13" font-weight="500" fill="#CBD5E1">Zod Validation</text></g>
   </g>
   <g class="in" style="animation-delay:0.22s">
@@ -109,12 +109,12 @@
     <text x="308" y="60" font-size="16" font-weight="700" fill="#F1F5F9">Backend</text>
     <text x="308" y="78" font-size="11.5" fill="#64748B">APIs &amp; services</text>
     <path d="M258 98H424" stroke="#1E293B"/>
-      <g class="in" style="animation-delay:0.62s"><rect x="258" y="112" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="272" cy="126" r="3.5" fill="#22D3EE"/><text x="284" y="130.5" font-size="13" font-weight="500" fill="#CBD5E1">Node.js</text></g>
-      <g class="in" style="animation-delay:0.69s"><rect x="258" y="148" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="272" cy="162" r="3.5" fill="#22D3EE"/><text x="284" y="166.5" font-size="13" font-weight="500" fill="#CBD5E1">Express.js</text></g>
-      <g class="in" style="animation-delay:0.76s"><rect x="258" y="184" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="272" cy="198" r="3.5" fill="#22D3EE"/><text x="284" y="202.5" font-size="13" font-weight="500" fill="#CBD5E1">ASP.NET Core</text></g>
-      <g class="in" style="animation-delay:0.83s"><rect x="258" y="220" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="272" cy="234" r="3.5" fill="#22D3EE"/><text x="284" y="238.5" font-size="13" font-weight="500" fill="#CBD5E1">PHP · Laravel</text></g>
+      <g class="in" style="animation-delay:0.62s"><rect x="258" y="112" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="272" cy="126" r="3.5" fill="#22D3EE"/><text x="284" y="130.5" font-size="13" font-weight="500" fill="#CBD5E1">ASP.NET Core · C#</text></g>
+      <g class="in" style="animation-delay:0.69s"><rect x="258" y="148" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="272" cy="162" r="3.5" fill="#22D3EE"/><text x="284" y="166.5" font-size="13" font-weight="500" fill="#CBD5E1">EF Core</text></g>
+      <g class="in" style="animation-delay:0.76s"><rect x="258" y="184" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="272" cy="198" r="3.5" fill="#22D3EE"/><text x="284" y="202.5" font-size="13" font-weight="500" fill="#CBD5E1">Node.js</text></g>
+      <g class="in" style="animation-delay:0.83s"><rect x="258" y="220" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="272" cy="234" r="3.5" fill="#22D3EE"/><text x="284" y="238.5" font-size="13" font-weight="500" fill="#CBD5E1">Express.js</text></g>
       <g class="in" style="animation-delay:0.90s"><rect x="258" y="256" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="272" cy="270" r="3.5" fill="#22D3EE"/><text x="284" y="274.5" font-size="13" font-weight="500" fill="#CBD5E1">REST · JWT Auth</text></g>
-      <g class="in" style="animation-delay:0.97s"><rect x="258" y="292" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="272" cy="306" r="3.5" fill="#22D3EE"/><text x="284" y="310.5" font-size="13" font-weight="500" fill="#CBD5E1">Puppeteer PDF</text></g>
+      <g class="in" style="animation-delay:0.97s"><rect x="258" y="292" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="272" cy="306" r="3.5" fill="#22D3EE"/><text x="284" y="310.5" font-size="13" font-weight="500" fill="#CBD5E1">PHP · Laravel</text></g>
   </g>
   <g class="in" style="animation-delay:0.34s">
     <rect x="456" y="24" width="202" height="314" rx="14" fill="#0F172A" fill-opacity="0.75" stroke="#1E293B"/>
@@ -149,8 +149,8 @@
       <g class="in" style="animation-delay:0.93s"><rect x="690" y="148" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="704" cy="162" r="3.5" fill="#60A5FA"/><text x="716" y="166.5" font-size="13" font-weight="500" fill="#CBD5E1">Nginx</text></g>
       <g class="in" style="animation-delay:1.00s"><rect x="690" y="184" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="704" cy="198" r="3.5" fill="#60A5FA"/><text x="716" y="202.5" font-size="13" font-weight="500" fill="#CBD5E1">Linux · Ubuntu</text></g>
       <g class="in" style="animation-delay:1.07s"><rect x="690" y="220" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="704" cy="234" r="3.5" fill="#60A5FA"/><text x="716" y="238.5" font-size="13" font-weight="500" fill="#CBD5E1">Git &amp; GitHub</text></g>
-      <g class="in" style="animation-delay:1.14s"><rect x="690" y="256" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="704" cy="270" r="3.5" fill="#60A5FA"/><text x="716" y="274.5" font-size="13" font-weight="500" fill="#CBD5E1">GitHub Actions</text></g>
-      <g class="in" style="animation-delay:1.21s"><rect x="690" y="292" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="704" cy="306" r="3.5" fill="#60A5FA"/><text x="716" y="310.5" font-size="13" font-weight="500" fill="#CBD5E1">Postman</text></g>
+      <g class="in" style="animation-delay:1.14s"><rect x="690" y="256" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="704" cy="270" r="3.5" fill="#60A5FA"/><text x="716" y="274.5" font-size="13" font-weight="500" fill="#CBD5E1">Jenkins · CI/CD</text></g>
+      <g class="in" style="animation-delay:1.21s"><rect x="690" y="292" width="166" height="28" rx="8" fill="#111A2E" stroke="#1E293B"/><circle cx="704" cy="306" r="3.5" fill="#60A5FA"/><text x="716" y="310.5" font-size="13" font-weight="500" fill="#CBD5E1">GitHub Actions</text></g>
   </g>
 
   <!-- AI-powered workflow -->

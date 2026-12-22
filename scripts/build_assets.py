@@ -65,15 +65,47 @@ ROLES = [
 ]
 
 STACK = [
-    ("Frontend", "UI & web apps", "frontend", T["indigo_soft"],
-     ["Next.js · App Router", "React", "TypeScript", "JavaScript", "HTML & CSS", "Zod Validation"]),
+    ("Frontend", "Web & desktop apps", "frontend", T["indigo_soft"],
+     ["Next.js · App Router", "React", "TypeScript", "Tailwind CSS", "Electron Desktop", "Zod Validation"]),
     ("Backend", "APIs & services", "backend", T["cyan"],
-     ["Node.js", "Express.js", "ASP.NET Core", "PHP · Laravel", "REST · JWT Auth", "Puppeteer PDF"]),
+     ["ASP.NET Core · C#", "EF Core", "Node.js", "Express.js", "REST · JWT Auth", "PHP · Laravel"]),
     ("Data", "Storage & caching", "database", T["violet"],
      ["PostgreSQL", "SQL Server", "MySQL", "Prisma ORM", "Drizzle ORM", "Redis"]),
     ("DevOps & Tools", "Ship & operate", "devops", T["blue"],
-     ["Docker", "Nginx", "Linux · Ubuntu", "Git & GitHub", "GitHub Actions", "Postman"]),
+     ["Docker", "Nginx", "Linux · Ubuntu", "Git & GitHub", "Jenkins · CI/CD", "GitHub Actions"]),
 ]
+
+# Platform architecture showcase. Deliberately high level: it shows the outcome
+# (one product, many customers, no forks) and never the internal design.
+ARCH = {
+    "kicker": "// platform architecture",
+    "title": "One product. Many customers. Zero forks.",
+    "core": ("Standard Product", "single codebase", ["Web", "API", "Mobile"]),
+    "config_title": "Configuration Layer",
+    "switches": ["Screens & fields", "Workflows & approvals", "Reports & access"],
+    "clients": [
+        ("Client A", "Enterprise", T["indigo_soft"]),
+        ("Client B", "Government", T["cyan"]),
+        ("Client C", "Hospitality", T["violet"]),
+        ("Client D", "Retail", T["blue"]),
+    ],
+    "outcomes": ["One codebase, many clients", "Per-client setup, no forks", "Dynamic screens & reports", "Tenant-isolated data"],
+}
+
+FEATURED = {  # wide product card
+    "file": "work-dynamic-billing.svg",
+    "name": "Dynamic Billing",
+    "sub": "Product · Multi-industry GST billing",
+    "badge": "Product",
+    "accent": T["cyan"],
+    "desc": [
+        "One billing product for every industry — each business",
+        "gets its own fields, invoice layout, taxes and reports",
+        "through configuration, not separate builds.",
+    ],
+    "tags": [".NET 10", "Next.js", "React", "Electron", "PostgreSQL"],
+    "industries": ["Café", "Retail", "Pharmacy", "Wholesale"],
+}
 
 AI_TOOLS = ["Claude Code", "OpenAI Codex", "Google Antigravity", "MCP & Agents"]
 
@@ -116,42 +148,33 @@ WORK = [  # client / professional projects (private source)
     },
 ]
 
-REPOS = [  # public repositories
+REPOS = [  # public repositories, shown as compact 3-up cards
     {
         "file": "project-vinoo-blog.svg",
         "name": "Vinoo-Blog",
         "sub": "Public repository",
         "accent": T["cyan"],
-        "desc": ["A modern blogging platform with dynamic content", "rendering and a responsive, mobile-first UI."],
+        "desc": ["Blogging platform with dynamic", "content and a responsive UI."],
         "lang": ("JavaScript", "#F1E05A"),
-        "tags": ["Web App", "AWS Amplify"],
+        "tags": ["Web App"],
     },
     {
         "file": "project-shc-attendance.svg",
         "name": "SHC-attendance",
         "sub": "Public repository",
         "accent": T["indigo_soft"],
-        "desc": ["Attendance management portal for academic", "institutions with role-based access & reports."],
+        "desc": ["Attendance portal for academic", "institutions with role-based access."],
         "lang": ("MySQL", "#00A3C4"),
-        "tags": ["Role-Based Auth", "Reports"],
+        "tags": ["Portal"],
     },
     {
         "file": "project-paypark.svg",
         "name": "Paypark",
         "sub": "Public repository",
         "accent": T["violet"],
-        "desc": ["Parking management & payment application for", "booking slots and handling digital payments."],
+        "desc": ["Parking slot booking and digital", "payment management app."],
         "lang": None,
-        "tags": ["Payments", "Booking", "Web App"],
-    },
-    {
-        "file": "project-dotnet-webapi.svg",
-        "name": ".NetWebApi_Sample",
-        "sub": "Public repository",
-        "accent": T["blue"],
-        "desc": ["RESTful service built with ASP.NET Web API in C# —", "controllers, routing configuration & Bootstrap UI."],
-        "lang": ("C#", "#178600"),
-        "tags": ["ASP.NET", "REST API"],
+        "tags": ["Payments", "Booking"],
     },
 ]
 
@@ -181,7 +204,7 @@ REDUCED_MOTION = """
 
 def svg_open(w, h, title, desc):
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{w}" height="{h}" '
         f'viewBox="0 0 {w} {h}" fill="none" role="img" aria-labelledby="title desc">\n'
         f'  <title id="title">{escape(title)}</title>\n'
         f'  <desc id="desc">{escape(desc)}</desc>\n'
@@ -570,7 +593,9 @@ ARROW = '<path d="M-5 5L5 -5M-3 -5h8v8"/>'
 
 
 def build_card(p, kind):
-    w, h, rx = 440, 170, 16
+    # work cards sit 2-up, public repos 3-up
+    w, h, rx = (440 if kind == "work" else 290), 170, 16
+    dfs = 13.5 if kind == "work" else 13
     a = p["accent"]
     fy = 138  # footer centre line
     footer, x = [], 24
@@ -597,7 +622,7 @@ def build_card(p, kind):
     footer = "\n    ".join(footer)
 
     desc = "\n    ".join(
-        f'<text x="24" y="{90 + i * 21}" font-size="13.5" fill="{T["muted"]}">{escape(line)}</text>'
+        f'<text x="24" y="{90 + i * 21}" font-size="{dfs}" fill="{T["muted"]}">{escape(line)}</text>'
         for i, line in enumerate(p["desc"])
     )
     corner = LOCK if kind == "work" else ARROW
@@ -614,7 +639,7 @@ def build_card(p, kind):
 {REDUCED_MOTION}  </style>
 
 {card_base(w, h, rx)}  <g clip-path="url(#clip)">
-    <circle class="orb" cx="420" cy="10" r="90" fill="{a}" opacity="0.2" filter="url(#soft)"/>
+    <circle class="orb" cx="{w - 20}" cy="10" r="90" fill="{a}" opacity="0.2" filter="url(#soft)"/>
   </g>
   <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="{rx}" stroke="{T['border']}" stroke-width="1.5"/>
 {border_beams(w, h, rx, [a], dur=7, length=120)}
@@ -623,13 +648,288 @@ def build_card(p, kind):
     <g transform="translate(42 40) scale(0.9)" stroke="{a}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{icon}</g>
     <text x="72" y="38" font-size="16.5" font-weight="700" fill="{T['text']}">{escape(p['name'])}</text>
     <text x="72" y="55" class="mono" font-size="11" fill="{T['dim']}">{escape(p['sub'])}</text>
-    <g class="{'' if kind == 'work' else 'arrow'}"><g transform="translate(408 34)" stroke="{T['dim']}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{corner}</g></g>
+    <g class="{'' if kind == 'work' else 'arrow'}"><g transform="translate({w - 32} 34)" stroke="{T['dim']}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{corner}</g></g>
   </g>
   <g class="in" style="animation-delay:.15s">
     {desc}
   </g>
   <g class="in" style="animation-delay:.3s">
     {footer}
+  </g>
+</svg>
+"""
+    write(p["file"], svg)
+
+
+# ---------------------------------------------------------- architecture ----
+LAYERS = '<path d="M0 -9l10 5-10 5-10-5z"/><path d="M-10 0.5l10 5 10-5"/><path d="M-10 5l10 5 10-5"/>'
+CHECK = '<path d="M-3.5 0l2.5 2.5 4.5-5"/>'
+ARCH_REDUCED = """
+    @media (prefers-reduced-motion: reduce) {
+      .packet { display: none; }
+      .flow, .knob, .track, .glow { animation: none !important; }
+    }
+"""
+
+
+def build_architecture():
+    w, h, rx = 900, 340, 20
+    A = ARCH
+    core_x, core_y, core_w, core_h = 36, 112, 210, 128
+    cfg_x, cfg_y, cfg_w, cfg_h = 318, 100, 236, 152
+    cl_x, cl_w, cl_h, cl_y0, cl_step = 620, 244, 38, 96, 44
+    mid_y = 176
+
+    # core chips
+    cx, core_chips = core_x + 20, []
+    for c in A["core"][2]:
+        cw = text_w(c, 11, 0.62) + 18
+        core_chips.append(
+            f'<rect x="{cx:.1f}" y="200" width="{cw:.1f}" height="22" rx="11" fill="{T["indigo"]}" fill-opacity="0.12" stroke="{T["indigo"]}" stroke-opacity="0.4"/>'
+            f'<text x="{cx + cw / 2:.1f}" y="215" text-anchor="middle" class="mono" font-size="11" fill="{T["indigo_pale"]}">{escape(c)}</text>'
+        )
+        cx += cw + 6
+    core_chips = "".join(core_chips)
+
+    # configuration switches
+    switches = []
+    for i, label in enumerate(A["switches"]):
+        sy = 170 + i * 28
+        d = 1.2 + i * 0.7
+        switches.append(
+            f'    <text x="{cfg_x + 20}" y="{sy + 4.5}" font-size="12.5" fill="{T["text_soft"]}">{escape(label)}</text>'
+            f'<rect class="track" style="animation-delay:{d:.1f}s" x="{cfg_x + cfg_w - 48}" y="{sy - 7}" width="28" height="14" rx="7"/>'
+            f'<circle class="knob" style="animation-delay:{d:.1f}s" cx="{cfg_x + cfg_w - 27}" cy="{sy}" r="5" fill="#F8FAFC"/>'
+        )
+    switches = "\n".join(switches)
+
+    # client nodes + connectors + packets
+    clients, wires, packets = [], [], []
+    sig = [(46, 30, 38), (30, 44, 24), (40, 22, 46), (24, 40, 34)]
+    for i, (name, sector, colour) in enumerate(A["clients"]):
+        y = cl_y0 + i * cl_step
+        cy = y + cl_h / 2
+        path = f"M{cfg_x + cfg_w} {mid_y}C{cfg_x + cfg_w + 36} {mid_y} {cl_x - 36} {cy} {cl_x} {cy}"
+        wires.append(f'  <path id="wire{i}" class="flow" d="{path}" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 5"/>')
+        packets.append(
+            f'  <circle class="packet" r="3.5" fill="{colour}" opacity="0">'
+            f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="2.4s" begin="{1.6 + i * 0.6:.1f}s" repeatCount="indefinite"/>'
+            f'<animateMotion dur="2.4s" begin="{1.6 + i * 0.6:.1f}s" repeatCount="indefinite"><mpath xlink:href="#wire{i}"/></animateMotion></circle>'
+        )
+        bars = "".join(
+            f'<rect x="{cl_x + 150}" y="{y + 9 + k * 7.5}" width="{bw}" height="4" rx="2" fill="{colour}" fill-opacity="{0.75 - k * 0.2:.2f}"/>'
+            for k, bw in enumerate(sig[i % len(sig)])
+        )
+        clients.append(
+            f'  <g class="in" style="animation-delay:{0.7 + i * 0.12:.2f}s">'
+            f'<rect x="{cl_x}" y="{y}" width="{cl_w}" height="{cl_h}" rx="10" fill="{T["surface"]}" fill-opacity="0.85" stroke="{T["border"]}"/>'
+            f'<rect x="{cl_x + 1}" y="{y + 9}" width="3" height="20" rx="1.5" fill="{colour}"/>'
+            f'<text x="{cl_x + 16}" y="{y + 17}" font-size="13" font-weight="700" fill="{T["text"]}">{escape(name)}</text>'
+            f'<text x="{cl_x + 16}" y="{y + 31}" class="mono" font-size="10.5" fill="{T["dim"]}">{escape(sector)}</text>'
+            f'{bars}'
+            f'<circle class="ping" style="animation-delay:{i * 0.5:.1f}s" cx="{cl_x + cl_w - 18}" cy="{cy}" r="3.5" fill="{T["green"]}"/>'
+            f'<circle cx="{cl_x + cl_w - 18}" cy="{cy}" r="3.5" fill="{T["green"]}"/></g>'
+        )
+    core_wire = f"M{core_x + core_w} {mid_y}H{cfg_x}"
+    packets.append(
+        f'  <circle class="packet" r="4" fill="{T["cyan"]}" opacity="0">'
+        f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="1.4s" begin="1.2s" repeatCount="indefinite"/>'
+        f'<animateMotion dur="1.4s" begin="1.2s" repeatCount="indefinite"><mpath xlink:href="#coreWire"/></animateMotion></circle>'
+    )
+
+    # outcome chips, centred
+    widths = [text_w(o, 12.5, 0.55) + 42 for o in A["outcomes"]]
+    total = sum(widths) + 10 * (len(widths) - 1)
+    ox, outcomes = (w - total) / 2, []
+    for i, (o, ow) in enumerate(zip(A["outcomes"], widths)):
+        outcomes.append(
+            f'  <g class="in" style="animation-delay:{1.1 + i * 0.1:.2f}s">'
+            f'<rect x="{ox:.1f}" y="288" width="{ow:.1f}" height="30" rx="15" fill="{T["surface_2"]}" stroke="{T["border"]}"/>'
+            f'<circle cx="{ox + 17:.1f}" cy="303" r="7.5" fill="{T["green"]}" fill-opacity="0.15"/>'
+            f'<g transform="translate({ox + 17:.1f} 303)" stroke="{T["green"]}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{CHECK}</g>'
+            f'<text x="{ox + 31:.1f}" y="307.5" font-size="12.5" font-weight="500" fill="{T["text_soft"]}">{escape(o)}</text></g>'
+        )
+        ox += ow + 10
+
+    svg = svg_open(
+        w, h, "Configuration-driven platform architecture",
+        "One standard product serves many customers. A configuration layer tailors screens, workflows, "
+        "reports and access for each client, with no code forks.",
+    )
+    svg += f"""  <defs>{card_defs(w, h, rx)}
+    <path id="coreWire" d="{core_wire}"/>
+    <linearGradient id="coreFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="{T['indigo']}" stop-opacity="0.22"/><stop offset="1" stop-color="{T['surface']}" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="cfgFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="{T['purple']}" stop-opacity="0.16"/><stop offset="1" stop-color="{T['surface']}" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <style>{BASE_CSS}
+    .orb {{ animation: orb 16s ease-in-out infinite; }}
+    @keyframes orb {{ 50% {{ transform: translate(-50px, 25px); }} }}
+    .flow {{ animation: flow 1.2s linear infinite; }}
+    @keyframes flow {{ to {{ stroke-dashoffset: -9; }} }}
+    .ping {{ transform-box: fill-box; transform-origin: center; animation: ping 2.2s cubic-bezier(0,0,.2,1) infinite; }}
+    @keyframes ping {{ 0% {{ transform: scale(1); opacity: .7; }} 80%, 100% {{ transform: scale(2.6); opacity: 0; }} }}
+    .track {{ fill: {T['cyan']}; fill-opacity: .55; animation: track 7s ease-in-out infinite; }}
+    @keyframes track {{ 0%, 8% {{ fill: #334155; }} 16%, 88% {{ fill: {T['cyan']}; }} 96%, 100% {{ fill: #334155; }} }}
+    .knob {{ animation: knob 7s ease-in-out infinite; }}
+    @keyframes knob {{ 0%, 8% {{ transform: translateX(-14px); }} 16%, 88% {{ transform: none; }} 96%, 100% {{ transform: translateX(-14px); }} }}
+    .glow {{ animation: glow 3.2s ease-in-out infinite; }}
+    @keyframes glow {{ 50% {{ stroke-opacity: .9; }} }}
+{REDUCED_MOTION}{ARCH_REDUCED}  </style>
+
+{card_base(w, h, rx)}  <g clip-path="url(#clip)">
+    <circle class="orb" cx="780" cy="30" r="130" fill="{T['indigo']}" opacity="0.2" filter="url(#soft)"/>
+    <circle cx="420" cy="{h}" r="130" fill="{T['purple']}" opacity="0.12" filter="url(#soft)"/>
+  </g>
+{card_edge(w, h, rx)}{border_beams(w, h, rx, [T['indigo_soft'], T['cyan']], dur=12, length=200)}
+  <g class="in">
+    <text x="36" y="46" class="mono" font-size="12" letter-spacing="2" fill="{T['cyan']}">{escape(A['kicker'])}</text>
+    <text x="36" y="76" font-size="22" font-weight="800" fill="{T['text']}">{escape(A['title'])}</text>
+  </g>
+
+  <!-- wires -->
+  <path class="flow" d="{core_wire}" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 5"/>
+{chr(10).join(wires)}
+
+  <!-- core -->
+  <g class="in" style="animation-delay:.3s">
+    <rect x="{core_x}" y="{core_y}" width="{core_w}" height="{core_h}" rx="16" fill="url(#coreFill)" stroke="{T['indigo']}" stroke-opacity="0.45"/>
+    <rect class="glow" x="{core_x}" y="{core_y}" width="{core_w}" height="{core_h}" rx="16" stroke="{T['indigo_soft']}" stroke-opacity="0.15" stroke-width="2"/>
+    <rect x="{core_x + 20}" y="{core_y + 20}" width="40" height="40" rx="11" fill="{T['indigo']}" fill-opacity="0.15" stroke="{T['indigo']}" stroke-opacity="0.45"/>
+    <g transform="translate({core_x + 40} {core_y + 40})" stroke="{T['indigo_pale']}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{LAYERS}</g>
+    <text x="{core_x + 72}" y="{core_y + 37}" font-size="14" font-weight="700" fill="{T['text']}">{escape(A['core'][0])}</text>
+    <text x="{core_x + 72}" y="{core_y + 54}" class="mono" font-size="11" fill="{T['dim']}">{escape(A['core'][1])}</text>
+    {core_chips}
+  </g>
+
+  <!-- configuration layer -->
+  <g class="in" style="animation-delay:.5s">
+    <rect x="{cfg_x}" y="{cfg_y}" width="{cfg_w}" height="{cfg_h}" rx="16" fill="url(#cfgFill)" stroke="{T['purple']}" stroke-opacity="0.45"/>
+    <text x="{cfg_x + 20}" y="{cfg_y + 30}" font-size="14" font-weight="700" fill="{T['text']}">{escape(A['config_title'])}</text>
+    <text x="{cfg_x + 20}" y="{cfg_y + 47}" class="mono" font-size="10.5" fill="{T['dim']}">tailored per client</text>
+{switches}
+  </g>
+
+  <!-- clients -->
+{chr(10).join(clients)}
+
+  <!-- data packets -->
+{chr(10).join(packets)}
+
+  <!-- outcomes -->
+{chr(10).join(outcomes)}
+</svg>
+"""
+    write("architecture.svg", svg)
+
+
+# ------------------------------------------------------- featured product ----
+RECEIPT = '<path d="M-7 -10h14v20l-3.5-2-3.5 2-3.5-2-3.5 2z"/><path d="M-3.5 -5h7M-3.5 -1h7M-3.5 3h4"/>'
+
+
+def build_featured():
+    w, h, rx = 900, 224, 20
+    p = FEATURED
+    a = p["accent"]
+    bx = round(92 + text_w(p["name"], 22, 0.6) + 16)  # badge sits after the title
+
+    tags, x = [], 32
+    for tag in p["tags"]:
+        cw = text_w(tag, 11.5, 0.6) + 22
+        tags.append(
+            f'<rect x="{x:.1f}" y="178" width="{cw:.1f}" height="26" rx="13" fill="{a}" fill-opacity="0.1" stroke="{a}" stroke-opacity="0.35"/>'
+            f'<text x="{x + cw / 2:.1f}" y="195" text-anchor="middle" class="mono" font-size="11.5" fill="{a}">{escape(tag)}</text>'
+        )
+        x += cw + 8
+    tags = "".join(tags)
+    desc = "\n    ".join(
+        f'<text x="32" y="{114 + i * 21}" font-size="14" fill="{T["muted"]}">{escape(line)}</text>'
+        for i, line in enumerate(p["desc"])
+    )
+
+    # invoice mock
+    ix, iy, iw, ih = 576, 22, 292, 180
+    n = len(p["industries"])
+    cyc = 2.5 * n
+    inds = "\n".join(
+        f'    <text class="ind" style="animation-delay:{0.8 + i * 2.5:.1f}s" x="{ix + iw - 52}" y="{iy + 30}" text-anchor="middle" font-size="11.5" font-weight="600" fill="{a}">{escape(name)}</text>'
+        for i, name in enumerate(p["industries"])
+    )
+    rows = [(96, "₹ 240.00"), (70, "₹ 560.00"), (118, "₹ 200.00")]
+    row_svg = "\n".join(
+        f'    <g class="fade" style="animation-delay:{0.9 + i * 0.25:.2f}s">'
+        f'<rect class="grow" style="animation-delay:{0.9 + i * 0.25:.2f}s" x="{ix + 18}" y="{iy + 58 + i * 22}" width="{bw}" height="8" rx="4" fill="#334155"/>'
+        f'<rect x="{ix + 158}" y="{iy + 58 + i * 22}" width="18" height="8" rx="4" fill="#273349"/>'
+        f'<text x="{ix + iw - 18}" y="{iy + 66 + i * 22}" text-anchor="end" class="mono" font-size="11" fill="{T["text_soft"]}">{amt}</text></g>'
+        for i, (bw, amt) in enumerate(rows)
+    )
+    qr_cells = [(0, 0), (1, 0), (3, 0), (0, 1), (2, 1), (3, 1), (1, 2), (2, 2), (0, 3), (2, 3), (3, 3)]
+    qr = "".join(
+        f'<rect x="{ix + 18 + cx * 7}" y="{iy + 136 + cy * 7}" width="6" height="6" rx="1" fill="{T["text_soft"]}" fill-opacity="0.7"/>'
+        for cx, cy in qr_cells
+    )
+
+    svg = svg_open(w, h, p["name"], f"{p['sub']}. " + " ".join(p["desc"]) + " Stack: " + ", ".join(p["tags"]) + ".")
+    svg += f"""  <defs>{card_defs(w, h, rx)}
+    <linearGradient id="totalGrad" x1="0" y1="0" x2="120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="{a}"/><stop offset="0.45" stop-color="{a}"/><stop offset="0.5" stop-color="#F8FAFC"/><stop offset="0.55" stop-color="{a}"/><stop offset="1" stop-color="{a}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="{ix + 100} 0;{ix + 400} 0" dur="4s" begin="2s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <style>{BASE_CSS}
+    .orb {{ animation: orb 14s ease-in-out infinite; }}
+    @keyframes orb {{ 50% {{ transform: translate(-60px, 20px); }} }}
+    .ind {{ opacity: 0; animation: ind {cyc:.1f}s ease-in-out infinite; }}
+    @keyframes ind {{ 0% {{ opacity: 0; }} {100 / n * 0.12:.1f}%, {100 / n * 0.88:.1f}% {{ opacity: 1; }} {100 / n:.1f}%, 100% {{ opacity: 0; }} }}
+    .grow {{ transform-box: fill-box; transform-origin: left; animation: grow .8s cubic-bezier(.2,.8,.2,1) both; }}
+    @keyframes grow {{ from {{ transform: scaleX(0); }} }}
+    .float {{ animation: bob 7s ease-in-out infinite; }}
+    @keyframes bob {{ 50% {{ transform: translateY(-5px); }} }}
+    .ping {{ transform-box: fill-box; transform-origin: center; animation: ping 2s cubic-bezier(0,0,.2,1) infinite; }}
+    @keyframes ping {{ 0% {{ transform: scale(1); opacity: .75; }} 80%, 100% {{ transform: scale(2.6); opacity: 0; }} }}
+{REDUCED_MOTION}    @media (prefers-reduced-motion: reduce) {{ .grow {{ animation: none !important; }} }}
+  </style>
+
+{card_base(w, h, rx)}  <g clip-path="url(#clip)">
+    <circle class="orb" cx="720" cy="20" r="140" fill="{a}" opacity="0.16" filter="url(#soft)"/>
+    <circle cx="80" cy="{h}" r="120" fill="{T['indigo']}" opacity="0.2" filter="url(#soft)"/>
+  </g>
+{card_edge(w, h, rx)}{border_beams(w, h, rx, [a, T['indigo_soft']], dur=11, length=190)}
+  <g class="in">
+    <rect x="32" y="28" width="46" height="46" rx="12" fill="{a}" fill-opacity="0.12" stroke="{a}" stroke-opacity="0.45"/>
+    <g transform="translate(55 51) scale(1.1)" stroke="{a}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{RECEIPT}</g>
+    <text x="92" y="52" font-size="22" font-weight="800" fill="{T['text']}">{escape(p['name'])}</text>
+    <text x="92" y="70" class="mono" font-size="11.5" fill="{T['dim']}">{escape(p['sub'])}</text>
+    <rect x="{bx}" y="34" width="84" height="24" rx="12" fill="{T['green']}" fill-opacity="0.1" stroke="{T['green']}" stroke-opacity="0.35"/>
+    <circle class="ping" cx="{bx + 15}" cy="46" r="3.5" fill="{T['green']}"/><circle cx="{bx + 15}" cy="46" r="3.5" fill="{T['green']}"/>
+    <text x="{bx + 25}" y="50" font-size="11.5" font-weight="600" fill="#A7F3D0">{escape(p['badge'])}</text>
+  </g>
+  <g class="in" style="animation-delay:.15s">
+    {desc}
+  </g>
+  <g class="in" style="animation-delay:.3s">{tags}</g>
+
+  <!-- invoice mock: the industry label rotates to show per-business configuration -->
+  <g class="in" style="animation-delay:.4s">
+   <g class="float">
+    <rect x="{ix}" y="{iy}" width="{iw}" height="{ih}" rx="12" fill="#0A1020" fill-opacity="0.92" stroke="{T['border']}"/>
+    <text x="{ix + 18}" y="{iy + 30}" class="mono" font-size="11" font-weight="700" letter-spacing="1.5" fill="{T['text_soft']}">TAX INVOICE</text>
+    <rect x="{ix + iw - 92}" y="{iy + 15}" width="80" height="22" rx="11" fill="{a}" fill-opacity="0.1" stroke="{a}" stroke-opacity="0.35"/>
+{inds}
+    <path d="M{ix + 18} {iy + 44}H{ix + iw - 18}" stroke="{T['border']}"/>
+{row_svg}
+    <path d="M{ix + 18} {iy + 124}H{ix + iw - 18}" stroke="{T['border']}"/>
+    {qr}
+    <g class="fade" style="animation-delay:1.8s">
+      <text x="{ix + 150}" y="{iy + 145}" class="mono" font-size="11" fill="{T['dim']}">GST 18%</text>
+      <text x="{ix + iw - 18}" y="{iy + 145}" text-anchor="end" class="mono" font-size="11" fill="{T['text_soft']}">₹ 180.00</text>
+      <text x="{ix + 150}" y="{iy + 166}" font-size="13" font-weight="700" fill="{T['text']}">Total</text>
+      <text x="{ix + iw - 18}" y="{iy + 166}" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="url(#totalGrad)">₹ 1,180.00</text>
+    </g>
+   </g>
   </g>
 </svg>
 """
@@ -678,6 +978,8 @@ if __name__ == "__main__":
     ASSETS.mkdir(exist_ok=True)
     build_hero()
     build_tech_stack()
+    build_architecture()
+    build_featured()
     for project in WORK:
         build_card(project, "work")
     for project in REPOS:
