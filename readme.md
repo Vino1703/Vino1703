@@ -1,187 +1,72 @@
 <div align="center">
 
-  <!-- 🌟 Custom Native Vector SVG Header Banner with Animated Dev Avatar -->
-  <a href="https://github.com/Vino1703" target="_blank">
-    <img src="assets/header.svg" width="100%" alt="Vinoth Kumar - Header Banner" />
-  </a>
+<img src="assets/hero.svg" width="100%" alt="Vinoth Kumar — Full Stack Engineer & Backend Architect" />
 
 <br/><br/>
 
-  <!-- ⚡ Native Vector Bash / Next.js & DevOps Typing Subtitle -->
-  <img src="assets/typing.svg" width="100%" alt="Typing Subtitle" />
+<a href="mailto:vinothkumarb1703@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-6366F1?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email" /></a>
+<a href="https://github.com/Vino1703?tab=repositories"><img src="https://img.shields.io/badge/Projects-Repositories-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="Repositories" /></a>
+<img src="https://komarev.com/ghpvc/?username=Vino1703&style=for-the-badge&color=A78BFA&label=Profile+Views" alt="Profile views" />
 
 </div>
-
----
-
-### 👨‍💻 Infrastructure & Engineering Architecture
-
-<div align="center">
-  <!-- Native Vector SVG Terminal Card -->
-  <img src="assets/about-terminal.svg" width="100%" alt="Terminal Architecture - Vinoth Kumar" />
-</div>
-
----
-
-### 🛠️ Fullstack, Backend & Cloud Architecture Matrix
-
-<div align="center">
-  <!-- Native Vector SVG Skills & Comprehensive Integrations Matrix -->
-  <img src="assets/skills-matrix.svg" width="100%" alt="Skills & Integrations Matrix" />
-
-  <br/><br/>
-
-  <!-- Modern Icon Bar (All Tools & Stacks) -->
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,express,postgres,prisma,mysql,php,laravel,docker,nginx,linux,ubuntu,git,github,vscode,postman,bash,redis&perline=10&theme=dark" alt="Tool Icons" />
-  </a>
-</div>
-
----
-
-### 📦 Featured Production Architectures & Repositories
-
-<div align="center">
-
-  <!-- Clickable Native Vector Repositories Matrix -->
-  <a href="https://github.com/Vino1703?tab=repositories" target="_blank">
-    <img src="assets/featured-architectures.svg" width="100%" alt="Featured Repositories" />
-  </a>
-
-<br/><br/>
-
-  <!-- Pinned Production Repositories (Native Animated Cards) -->
-  <table border="0" align="center">
-    <tr align="center">
-      <td>
-        <a href="https://github.com/Vino1703/Vinoo-Blog" target="_blank">
-          <img src="assets/repo-vinoo-blog.svg" width="415" alt="Vinoo-Blog" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/Vino1703/Vino1703" target="_blank">
-          <img src="assets/repo-vino1703.svg" width="415" alt="Vino1703 Profile Hub" />
-        </a>
-      </td>
-    </tr>
-  </table>
 
 <br/>
 
-  <!-- Direct Repository & Architecture Quick Action Badges -->
-  <table border="0" align="center">
-    <tr align="center">
-      <td>
-        <a href="https://github.com/Vino1703/Vinoo-Blog" target="_blank">
-          <img src="https://img.shields.io/badge/📝_Vinoo--Blog-Web_Platform-06B6D4?style=for-the-badge&logo=javascript&logoColor=white" alt="Vinoo Blog" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/Vino1703/SHC-attendance" target="_blank">
-          <img src="https://img.shields.io/badge/🎓_SHC--Attendance-Management_Portal-22C55E?style=for-the-badge&logo=mysql&logoColor=white" alt="SHC Attendance" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/Vino1703" target="_blank">
-          <img src="https://img.shields.io/badge/⚡_GitHub_Hub-Full_Stack-16A34A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Hub" />
-        </a>
-      </td>
-    </tr>
-  </table>
+## About Me
 
-</div>
+I'm a **Full Stack Engineer & Backend Architect** based in Coimbatore, India, currently working at **Abn Consultancy Services**. I build production web platforms end to end — type-safe **Next.js** frontends, scalable **Node.js / PHP** APIs and well-modelled **PostgreSQL** databases.
 
----
+- **Building** — scalable APIs and full stack apps with Next.js, Node.js & TypeScript
+- **Data** — relational modelling, migrations and query tuning with PostgreSQL, Prisma & MySQL
+- **Security** — JWT rotation, Argon2id hashing, Zod validation and Redis-backed rate limiting
+- **Principles** — clean architecture, fail-fast configuration and code that's easy to maintain
+- **Open to** — collaborating on backend-heavy and full stack products
 
-### 📈 Live GitHub Telemetry & Real-Time Performance
+<br/>
+
+## Tech Stack
 
 <div align="center">
 
-  <!-- Live GitHub Readme Stats & Streak Cards -->
-  <table border="0" align="center">
-    <tr align="center">
-      <td>
-        <a href="https://github.com/Vino1703" target="_blank">
-          <img src="assets/github-stats.svg" width="415" alt="Vinoth's GitHub Stats" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/Vino1703" target="_blank">
-          <img src="assets/github-streak.svg" width="415" alt="GitHub Streak" />
-        </a>
-      </td>
-    </tr>
-  </table>
+<img src="assets/tech-stack.svg" width="100%" alt="Tech stack: Next.js, React, TypeScript, Node.js, Express, PHP, Laravel, ASP.NET, PostgreSQL, MySQL, Prisma, Redis, Docker, Nginx, Linux, Git" />
 
 <br/><br/>
 
-  <!-- Top Languages Card -->
-  <a href="https://github.com/Vino1703" target="_blank">
-    <img src="assets/top-languages.svg" width="100%" alt="Top Languages" />
-  </a>
-
-<br/><br/>
-
-  <!-- Native Vector Stats & Metrics -->
-  <img src="assets/stats-metrics.svg" width="100%" alt="System Telemetry" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,express,php,laravel,cs,dotnet,postgres,mysql,prisma,redis,docker,nginx,linux,git,github,postman&perline=10&theme=dark" alt="Technology icons" />
 
 </div>
 
----
+<br/>
 
-### 🐍 Contribution Activity Flow (Snake Game)
-
-<div align="center">
-  <!-- Dynamic GitHub Snake Eating Contribution Grid -->
-  <a href="https://github.com/Vino1703" target="_blank">
-    <img src="assets/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation" />
-  </a>
-</div>
-
----
-
-### 📬 Direct Communication & Transmission
+## Featured Projects
 
 <div align="center">
 
-  <!-- Clickable Native Vector Contact Form Card (Opens Gmail Web Directly) -->
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vinothkumarb1703@gmail.com&su=Engineering%20Inquiry%20%7C%20Full%20Stack%20Development&body=Hi%20Vinoth,%0A%0AI%20am%20interested%20in%20collaborating%20with%20you%20on%20a%20project:%0A%0A-%20Project%20Type:%20(e.g.%20Next.js%2016%20/%20Microservices%20/%20PostgreSQL%20/%20High-Concurrency%20API%20/%20PHP%20Migration)%0A-%20Technologies:%20(TypeScript,%20Prisma,%20Node.js,%20Docker,%20Redis)%0A-%20Timeline%20&%20Scope:%0A%0ABest%20regards," target="_blank">
-    <img src="assets/contact-form.svg" width="100%" alt="Contact Form Card - Click to Send Mail" />
-  </a>
-
-<br/><br/>
-
-  <!-- Interactive Redirect Action Buttons -->
-  <table border="0" align="center">
-    <tr align="center">
-      <td>
-        <!-- Open in Gmail Web -->
-        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vinothkumarb1703@gmail.com&su=Project%20Inquiry%20from%20GitHub&body=Hi%20Vinoth,%0A%0AI%20would%20like%20to%20discuss%20a%20software%20engineering%20project%20with%20you.%0A%0ABest%20regards," target="_blank">
-          <img src="https://img.shields.io/badge/🔴_Open_in_Gmail-Direct_Browser_Compose-EF4444?style=for-the-badge&logo=gmail&logoColor=white" alt="Open in Gmail" />
-        </a>
-      </td>
-      <td>
-        <!-- Open in System Mail App -->
-        <a href="mailto:vinothkumarb1703@gmail.com?subject=Project%20Inquiry%20via%20GitHub&body=Hi%20Vinoth,%0A%0AI%20am%20interested%20in%20working%20with%20you%20on%20a%20development%20project.%0A%0ABest%20regards," target="_blank">
-          <img src="https://img.shields.io/badge/✉️_Mail_App-Default_Email_Client-22C55E?style=for-the-badge&logo=gmail&logoColor=white" alt="Send Mail" />
-        </a>
-      </td>
-      <td>
-        <!-- GitHub Profile Link -->
-        <a href="https://github.com/Vino1703" target="_blank">
-          <img src="https://img.shields.io/badge/⚡_GitHub_Profile-Vino1703-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-        </a>
-      </td>
-    </tr>
-  </table>
+<a href="https://github.com/Vino1703/Vinoo-Blog"><img src="assets/project-vinoo-blog.svg" width="49%" alt="Vinoo-Blog" /></a>
+<a href="https://github.com/Vino1703/SHC-attendance"><img src="assets/project-shc-attendance.svg" width="49%" alt="SHC-attendance" /></a>
+<a href="https://github.com/Vino1703/Paypark"><img src="assets/project-paypark.svg" width="49%" alt="Paypark" /></a>
+<a href="https://github.com/Vino1703/.NetWebApi_Sample"><img src="assets/project-dotnet-webapi.svg" width="49%" alt=".NetWebApi_Sample" /></a>
 
 </div>
 
----
+<br/>
+
+## Contribution Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vino1703/Vino1703/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vino1703/Vino1703/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/Vino1703/Vino1703/output/snake-dark.svg" width="100%" alt="Snake eating my GitHub contribution graph" />
+</picture>
+
+</div>
 
 <br/>
 
 <div align="center">
-  <!-- Native Vector SVG Footer -->
-  <img src="assets/footer.svg" width="100%" alt="Footer" />
+
+<img src="assets/footer-wave.svg" width="100%" alt="Thanks for stopping by" />
+
 </div>

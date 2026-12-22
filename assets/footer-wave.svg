@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Thanks for visiting</title>
+  <desc id="desc">Animated wave footer with a thank-you note.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1120"/>
+      <stop offset="0.6" stop-color="#0D1430"/>
+      <stop offset="1" stop-color="#150F2E"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="900" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#334155" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.85"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="1" y="1" width="898" height="148" rx="20"/></clipPath>
+    <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="48"/></filter>
+
+    <linearGradient id="w1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6366F1"/><stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A855F7"/><stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif; }
+    .mono, .mono text { font-family: 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace; }
+    .in { opacity: 0; animation: fadeUp .9s cubic-bezier(.2,.8,.2,1) forwards; }
+    .fade { opacity: 0; animation: fadeIn .6s ease forwards; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes fadeIn { to { opacity: 1; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .wave { animation: wave linear infinite; }
+    .w-a { animation-duration: 14s; }
+    .w-b { animation-duration: 20s; animation-direction: reverse; }
+    .w-c { animation-duration: 26s; }
+    @keyframes wave { to { transform: translateX(-900px); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .in, .fade, .r1 { opacity: 1 !important; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="898" height="148" rx="20" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <g transform="translate(0 34)"><path class="wave w-c" d="M0 70C150 40 300 40 450 70S750 100 900 70S1200 40 1350 70S1650 100 1800 70V160H0Z" fill="url(#w2)" opacity="0.18"/></g>
+    <g transform="translate(0 46)"><path class="wave w-b" d="M0 70C150 40 300 40 450 70S750 100 900 70S1200 40 1350 70S1650 100 1800 70V160H0Z" fill="url(#w1)" opacity="0.22"/></g>
+    <g transform="translate(0 60)"><path class="wave w-a" d="M0 70C150 40 300 40 450 70S750 100 900 70S1200 40 1350 70S1650 100 1800 70V160H0Z" fill="url(#w1)" opacity="0.35"/></g>
+  </g>
+  <rect x="1" y="1" width="898" height="148" rx="20" stroke="url(#edge)" stroke-width="1.5"/>
+
+  <g class="in">
+    <text x="450" y="56" text-anchor="middle" font-size="20" font-weight="700" fill="#F1F5F9">Thanks for stopping by</text>
+  </g>
+  <g class="in" style="animation-delay:.2s">
+    <text x="450" y="82" text-anchor="middle" class="mono" font-size="12.5" letter-spacing="1" fill="#94A3B8">let's build something reliable together</text>
+  </g>
+</svg>
